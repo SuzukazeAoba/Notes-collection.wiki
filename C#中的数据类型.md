@@ -15,5 +15,9 @@ uint i = 10, y = 20;//无符号的32位整数
 只能用true和false，不能用0和1
 
 `bool isMan = true;`
+### 字符类型
+必须用单引号
+
+`char a = 'A';`
 ### 整数转成字符串
 `string s = i.ToString();`
