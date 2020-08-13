@@ -6,3 +6,5 @@
 `const int SalesTax = 0.06;`
 ### 整数
 `int i = 10, y = 20;`
+### 整数转成字符串
+`string s = i.ToString();`
