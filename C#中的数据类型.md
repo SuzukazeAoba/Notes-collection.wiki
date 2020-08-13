@@ -27,6 +27,6 @@ string str3 = str1 + str2;
 ```
 如果不需要把反斜杠（\）解释为转义字符，则在最开始加上一个@
 
-`string filepaht = @"C:\ProCSharp";`
+`string filepath = @"C:\ProCSharp";`
 ### 整数转成字符串
 `string s = i.ToString();`
