@@ -19,5 +19,11 @@ uint i = 10, y = 20;//无符号的32位整数
 必须用单引号
 
 `char a = 'A';`
+### 字符串类型
+```
+string str1 = "Hello ";
+string str2 = "World";
+string str3 = str1 + str2;
+```
 ### 整数转成字符串
 `string s = i.ToString();`
