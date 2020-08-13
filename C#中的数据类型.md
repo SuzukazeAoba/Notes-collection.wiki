@@ -11,5 +11,9 @@ uint i = 10, y = 20;//无符号的32位整数
 ```
 ### 浮点数
 `double a = 12.3`
+### 布尔类型
+只能用true和false，不能用0和1
+
+`bool isMan = true;`
 ### 整数转成字符串
 `string s = i.ToString();`
